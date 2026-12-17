@@ -1,0 +1,2 @@
+# Dépendances Python de NitroType Galaxy
+pygame==2.6.1
