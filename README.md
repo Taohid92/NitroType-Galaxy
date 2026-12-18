@@ -1,114 +1,157 @@
-# NitroType Galaxy
+# 🚀 NitroType Galaxy
 
-**NitroType Galaxy v1.2.0** est un jeu de course et de dactylographie développé en Python avec Pygame.
+**NitroType Galaxy** is a Python typing and racing game developed with Pygame by **Taohid92**.
 
-Le joueur participe à des courses en saisissant correctement des phrases. La progression et la précision de frappe permettent de battre les adversaires contrôlés par l'ordinateur ou de jouer avec d'autres personnes sur un réseau local (LAN).
+Improve your typing speed, challenge AI opponents, unlock new levels, and compete with friends over a local network!
 
-## Fonctionnalités
+## 🎮 Features
 
-- Mode solo avec **25 niveaux** de difficulté progressive.
-- Courses contre trois adversaires contrôlés par l'ordinateur.
-- Mesure du rythme de frappe en WPM (mots par minute).
-- Mode multijoueur en réseau local (LAN), avec création et recherche de salons.
-- Choix de la difficulté en multijoueur LAN.
-- Sélection des niveaux et suivi de la progression.
-- Enregistrement local des résultats et des paramètres audio.
-- Effets sonores et musiques de course.
+- **25 Progressive Levels** – Improve your skills as you advance through increasingly challenging levels.
+- **Single-Player Mode** – Race against computer-controlled opponents.
+- **AI Opponents** – Compete against three AI racers.
+- **Local Multiplayer (LAN)** – Play with friends over a local network.
+- **Typing Speed Measurement** – Track your typing performance in WPM (Words Per Minute).
+- **Difficulty Selection** – Choose your preferred difficulty.
+- **Progress Tracking** – Save your achievements and game progress locally.
+- **Sound Effects & Music** – Enjoy sound effects and background music throughout the game.
 
-> Le menu indique également une option de jeu en ligne comme fonctionnalité à venir. Le multijoueur actuellement implémenté dans cette version est le mode LAN.
+## 🖥️ Screenshots
 
-## Captures d'écran
+Screenshots of NitroType Galaxy will be added here.
 
-Les captures d'écran du jeu pourront être ajoutées ici.
+## 📥 Download
 
-## Télécharger le jeu (Windows)
+The latest stable Windows version is available in the GitHub Releases section.
 
-La version Windows compilée sera publiée dans la section **Releases** de ce dépôt.
+**Current Version: v1.2.0**
 
-[Consulter les versions et télécharger NitroType Galaxy](../../releases)
+[Download NitroType Galaxy](../../releases/latest)
 
-Lorsqu'une release est publiée, télécharge le fichier `.exe` qui lui est associé.
+### Windows Installation
 
-## Lancer depuis le code source
+1. Open the Releases section.
+2. Download `NitroTypeGalaxy.v1.2.0.exe`.
+3. Run the executable.
+4. Enjoy the game!
 
-### Prérequis
+No Python installation is required to run the compiled Windows version.
 
-- Python 3.12 recommandé (version utilisée dans l'environnement fourni avec le projet).
-- pip.
+## 🛠️ Run from Source Code
+
+If you want to run the game directly from its Python source code, follow these instructions.
+
+### Requirements
+
+- Python 3.12 (recommended)
+- Pygame 2.6.1
 
 ### Installation
 
-1. Clone le dépôt ou télécharge son code source.
-2. Ouvre un terminal dans le dossier du projet.
-3. Crée et active un environnement virtuel (recommandé) :
+**1. Clone the repository**
 
-   ```bash
-   python -m venv .venv
-   ```
+```bash
+git clone https://github.com/Taohid92/NitroType-Galaxy.git
+```
 
-   Sous Windows :
+**2. Enter the project directory**
 
-   ```powershell
-   .venv\Scripts\activate
-   ```
+```bash
+cd NitroType-Galaxy
+```
 
-4. Installe la dépendance :
+**3. Create a virtual environment**
 
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
+```bash
+python -m venv .venv
+```
 
-5. Lance le jeu :
+**4. Activate the virtual environment**
 
-   ```bash
-   python main.py
-   ```
+Windows:
 
-Conserve les fichiers et le dossier `assets/` à leur emplacement : le jeu utilise des chemins relatifs pour charger ses ressources.
+```powershell
+.venv\Scripts\activate
+```
 
-## Commandes
+**5. Install dependencies**
 
-| Touche | Action |
-|---|---|
-| Flèches haut / bas | Naviguer dans les menus |
-| Flèches gauche / droite | Régler le volume ou choisir un niveau |
-| Entrée | Valider un choix |
-| Espace | Passer l'introduction |
-| Échap | Revenir en arrière ou ouvrir le menu de pause selon l'écran |
-| Souris | Sélectionner les éléments interactifs |
+```bash
+python -m pip install -r requirements.txt
+```
 
-Les commandes spécifiques affichées à l'écran pendant les salons et les courses restent prioritaires.
+**6. Launch the game**
 
-## Structure du projet
+```bash
+python main.py
+```
+
+## 📁 Project Structure
 
 ```text
 NitroType-Galaxy/
-├── assets/          # Sons et musiques
-├── main.py          # Point d'entrée
-├── menu.py          # Menus et navigation
-├── fenetre.py       # Gestion de l'affichage
-├── race.py          # Logique des courses
-├── levels.py        # Niveaux, textes et adversaires IA
-├── network.py       # Multijoueur LAN
-├── effects.py       # Effets visuels et sonores
-├── save.py          # Sauvegarde locale
-├── ui.py            # Éléments d'interface
-├── utils.py         # Fonctions utilitaires
+│
+├── assets/          # Game sounds and resources
+│
+├── main.py          # Main entry point
+├── menu.py          # Game menus
+├── fenetre.py       # Window management
+├── effects.py       # Visual and sound effects
+├── levels.py        # Levels and AI opponents
+├── network.py       # LAN multiplayer system
+├── race.py          # Racing mechanics
+├── save.py          # Local save management
+├── ui.py            # User interface
+├── utils.py         # Utility functions
+│
+├── README.md
+├── LICENSE
 ├── requirements.txt
-├── .gitignore
-└── README.md
+└── .gitignore
 ```
 
-## Sauvegardes
+## 💾 Save System
 
-Le jeu crée et met à jour un fichier `save.json` local pour conserver la progression et les paramètres. Ce fichier est propre à chaque joueur et ne doit pas être partagé dans le dépôt.
+NitroType Galaxy automatically stores player progress and settings locally in a `save.json` file.
 
-## Auteur
+This file is generated by the game and is specific to each player.
+
+## 🌌 What's Coming Next?
+
+### 🚀 NitroType Galaxy 2.0 — Coming Soon!
+
+A new racing experience is on its way!
+
+**What's new in version 2.0?**
+
+- Improved game interface.
+- Full French and English language support.
+- New enhancements and gameplay improvements.
+
+Expected release: Coming soon!
+
+Stay tuned for the next generation of NitroType Galaxy!
+
+## 🌍 Language Support
+
+- **v1.2.0:** French 🇫🇷
+- **v2.0.0 (Coming Soon):** French 🇫🇷 and English 🇬🇧
+
+The current version (v1.2.0) is available in French only. Full bilingual support will be introduced in version 2.0.0.
+
+## 👨‍💻 Developer
 
 **Taohid92**
 
-## Licence
+Created with Python and Pygame.
 
-Le code source de ce projet est distribué sous licence MIT. Consulte le fichier `LICENSE`.
+## 📜 License
 
-**Note concernant les ressources :** avant de publier le dépôt sous licence MIT, vérifie que tu possèdes les droits nécessaires pour redistribuer tous les sons, musiques, images et autres ressources incluses. La licence MIT ne peut pas accorder des droits que tu ne possèdes pas sur des éléments tiers.
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for more information.
+
+---
+
+⭐ If you enjoy NitroType Galaxy, consider giving the repository a star on GitHub!
+
+**Thank you for playing NitroType Galaxy!** 🚀
